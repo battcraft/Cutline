@@ -1,0 +1,6 @@
+{
+  "name": "Cutline Studio",
+  "description": "Agentic video production workbench and curated skill orchestrator for code-driven motion graphics, storyboards, rough cuts, and procedural effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
